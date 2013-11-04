@@ -17,4 +17,4 @@
 * <code>In Progress</code>
  * <code>-> Complete</code>
 * <code>Complete</code>
-* <code>-> Cancelled</code>
+* <code>Cancelled</code>
