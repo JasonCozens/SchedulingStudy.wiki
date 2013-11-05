@@ -1,7 +1,14 @@
 * A Job is the smallest unit of work.
 * A Job Always Starts at <code>Pending</code>
 
-## Job State Transition Diagram 1
+## Job Class 1
+
+The first job is simple:
+
+```text
+    Pending -> In Progress -> Complete
+```
+### State Transition Diagram 1
 
 * <code>Pending</code>
  * <code>-> In Progress</code>
