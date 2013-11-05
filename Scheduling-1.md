@@ -1,7 +1,7 @@
 # Scheduling Study
 
 Scheduling is a common problem.
-There are many different types of schedulers.
+Some examples are:
 
 * Warehouse Software
 * Grocery Distribution
@@ -9,6 +9,13 @@ There are many different types of schedulers.
 * Operating System Process Scheduling
 * Production Systems
 * JIT Just in Time
+
+Though these are all scheduling problems their characteristics vary.
+
+## Objects of this Study
+
+One of the main objects of this study is to look at how we can use continuous integration.
+We want to go from one version of the system to another with a minimum of loss of data.
 
 ## Job Class 1
 
