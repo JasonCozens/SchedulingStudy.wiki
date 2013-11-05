@@ -1,7 +1,12 @@
-* A Job is the smallest unit of work.
-* A Job Always Starts at <code>Pending</code>
+# Scheduling Study
+
+Scheduling is a common problem.
+There are many different types of schedulers.
 
 ## Job Class 1
+
+* A Job is the smallest unit of work.
+* A Job Always Starts at <code>Pending</code>
 
 The first job is simple:
 
