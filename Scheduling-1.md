@@ -3,6 +3,13 @@
 Scheduling is a common problem.
 There are many different types of schedulers.
 
+* Warehouse Software
+* Grocery Distribution
+* Taxi Software
+* Operating System Process Scheduling
+* Production Systems
+* JIT Just in Time
+
 ## Job Class 1
 
 * A Job is the smallest unit of work.
