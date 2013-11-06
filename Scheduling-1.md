@@ -14,13 +14,18 @@ Though these are all scheduling problems their characteristics vary.
 
 ## Objects of this Study
 
-One of the main objects of this study is to look at how we can use continuous integration.
+One of the main objects of this study is to look at how we can use continuous integration
+during development.
 We want to go from one version of the system to another with a minimum of loss of data.
 
 ## Job Class 1
 
+We start by looking at a Job.
+With Job Class 1 we define the following:
+
 * A Job is the smallest unit of work.
 * A Job Always Starts at <code>Pending</code>
+* All Jobs go through the states: <code>Pending -> In Progress -> Complete</code>
 
 The first job is simple:
 
