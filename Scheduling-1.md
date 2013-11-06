@@ -40,6 +40,16 @@ The first job is simple:
  * <code>-> Complete</code>
 * <code>Complete</code>
 
+### Job Factory
+
+```python
+    jobFactory = JobFactory()
+    while True:
+        job = jobFactory.Create()
+        if resource.Free:
+            resource.Process(job)
+```
+
 ## Job State Transition Diagram 2
 
 * <code>Pending</code>
