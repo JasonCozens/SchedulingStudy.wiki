@@ -4,6 +4,11 @@ Scheduling is an important problems and occurs in many areas.
 
 The task can be seen as a scheduler. Let's look at matching brackets.
 
+## Base 3
+
+```python
+    ['H', 'I', 'T']
+```
 One of the reasons for this project is to study software development.
 The initial aim is to start with test driven development.
 The first task is to generate test data.
