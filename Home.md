@@ -1,5 +1,9 @@
 Scheduling is an important problems and occurs in many areas.
 
+# The Stack as a Scheduler
+
+The task can be seen as a scheduler. Let's look at matching brackets.
+
 One of the reasons for this project is to study software development.
 The initial aim is to start with test driven development.
 The first task is to generate test data.
