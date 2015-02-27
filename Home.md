@@ -1,3 +1,5 @@
+Scheduling is an important problems and occurs in many areas.
+
 One of the reasons for this project is to study software development.
 The initial aim is to start with test driven development.
 The first task is to generate test data.
